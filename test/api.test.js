@@ -2,7 +2,7 @@ const assert = require("node:assert/strict");
 const { once } = require("node:events");
 const { randomUUID } = require("node:crypto");
 const { after, before, test } = require("node:test");
-const { createApp } = require("../server");
+const { createApp } = require("../application");
 const Ingreso = require("../models/Ingresos");
 
 let server;

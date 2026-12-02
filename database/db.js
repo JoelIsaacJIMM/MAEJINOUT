@@ -1,4 +1,5 @@
 const mongoose = require('mongoose');
+const { MongoClient } = require('mongodb');
 
 async function conectarDB() {
     const mongoUri = process.env.MONGO_URI?.trim();
@@ -13,3 +14,4 @@ async function conectarDB() {
 }
 
 module.exports = conectarDB;
+
